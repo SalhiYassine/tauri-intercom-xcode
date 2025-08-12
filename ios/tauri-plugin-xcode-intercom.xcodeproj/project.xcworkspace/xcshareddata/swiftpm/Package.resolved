@@ -1,0 +1,24 @@
+{
+  "originHash" : "4dd2c47c3819b8bf3446ba63db6dc3d7aff97d548ccb2ed73bf2846d3de30934",
+  "pins" : [
+    {
+      "identity" : "intercom-ios-sp",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/intercom/intercom-ios-sp",
+      "state" : {
+        "revision" : "e9e5f72079cc68f9f256b68d9cb071319295eb1e",
+        "version" : "19.1.1"
+      }
+    },
+    {
+      "identity" : "swift-rs",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Brendonovich/swift-rs",
+      "state" : {
+        "revision" : "f64a4514de07f450ec5b6aa297624cd3479d9579",
+        "version" : "1.0.7"
+      }
+    }
+  ],
+  "version" : 3
+}
